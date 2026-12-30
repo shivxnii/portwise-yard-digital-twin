@@ -1,0 +1,23 @@
+{
+  "name": "portwise-yard",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Real-time container yard management with a 3D digital twin",
+  "scripts": {
+    "postinstall": "npm --prefix server install && npm --prefix web-portwise install && npm --prefix tracker install",
+    "dev": "npm run build:tracker && concurrently -k -n server,web -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix web-portwise run dev\"",
+    "build": "npm run build:tracker && npm --prefix web-portwise run build",
+    "start": "npm run build && npm --prefix server run start",
+    "dev:demo": "npm run build:tracker && concurrently -k -n server,web -c cyan,magenta \"npm --prefix server run dev -- --demo\" \"npm --prefix web-portwise run dev\"",
+    "dev:live": "npm run build:tracker && concurrently -k -n server,web -c cyan,magenta \"npm --prefix server run dev -- --live\" \"npm --prefix web-portwise run dev\"",
+    "start:demo": "npm run build && npm --prefix server run start -- --demo",
+    "start:live": "npm run build && npm --prefix server run start -- --live",
+    "mock-esp32": "npm --prefix server run mock-esp32 --",
+    "test": "npm --prefix server test && npm --prefix web-portwise test && npm --prefix tracker run test:sim",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix web-portwise run typecheck && npm --prefix tracker run typecheck",
+    "build:tracker": "npm --prefix tracker run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

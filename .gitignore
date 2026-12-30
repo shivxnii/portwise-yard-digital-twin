@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.expo
+.rork
+server/data/*.jsonl
+server/data/*.seeding
+server/config/cranes.json
+*.log
+server/data/phone-*
+
+tracker/dist/

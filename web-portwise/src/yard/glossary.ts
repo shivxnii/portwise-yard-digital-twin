@@ -1,0 +1,30 @@
+/** Plain-language meanings of the technical words used in the app. Keep each one to a sentence or two. */
+export const GLOSSARY = {
+  teu: { term: "TEU", plain: "Twenty-foot equivalent unit: the standard way to count containers. A 20 ft box is 1 TEU, a 40 ft box is 2 TEU." },
+  rtg: { term: "RTG crane", plain: "A rubber-tyred gantry crane: the big wheeled crane that straddles a block of containers and lifts them one by one. Each block has one." },
+  gantry: { term: "Along the block", plain: "How far the crane has driven along the block, measured in metres from the west edge of the yard (the crane's 'gantry' position)." },
+  trolley: { term: "Across the block", plain: "How far the lifting trolley has moved across the crane's width, in metres from the south edge of the yard." },
+  spreader: { term: "Spreader", plain: "The steel frame that hangs from the crane and clamps onto the top of a container." },
+  height: { term: "Spreader height", plain: "How high the spreader is above the ground, in metres." },
+  swing: { term: "Swing", plain: "How much the hanging load is swaying, in degrees. A large swing means the crane has to slow down." },
+  twistlock: { term: "Twist-locks", plain: "The four corner pins on the spreader. 'Locked' means it is gripping a container; 'open' means it is empty." },
+  uwb: { term: "UWB", plain: "Ultra-wideband radio positioning: tags and fixed anchors work out where something is to within a few centimetres. Think of it as indoor GPS for the yard." },
+  uwbq: { term: "Position signal", plain: "How strong and trustworthy the radio position reading is. Below about 40% the twin leans on the other sensors instead." },
+  encoder: { term: "Encoder", plain: "A sensor on a wheel or motor that counts rotations, so the system knows how far the crane has moved." },
+  imu: { term: "IMU", plain: "A small motion sensor (accelerometer and gyroscope) on the spreader. It tells the system how the load is swinging." },
+  hoist: { term: "Hoist sensor", plain: "Measures how much rope is paid out, which gives the height of the spreader." },
+  rfid: { term: "RFID", plain: "Radio tag reading. Every container carries a tag, and readers at the gate identify it as the truck drives past." },
+  esp32: { term: "ESP32", plain: "The small, low-cost controller board that reads a crane's sensors and sends the readings over Wi-Fi." },
+  heartbeat: { term: "Heartbeat", plain: "A tiny 'I am alive' message each device sends every few seconds. If it stops, the device is probably off or has lost Wi-Fi." },
+  dwell: { term: "Days in yard", plain: "How long a container has been waiting in the yard. Green is new, red is a week or more." },
+  utilisation: { term: "Space used", plain: "The share of all stacking spaces in the yard that currently hold a container." },
+  fused: { term: "Best estimate", plain: "The twin combines the wheel counters and the radio position to get one position that is more accurate than either alone." },
+  bias: { term: "Correction", plain: "How far the system has to nudge the wheel-counter position to make it agree with the radio position. Near zero is good." },
+  calibration: { term: "Calibration", plain: "Telling the system exactly how many metres one sensor count is worth, and where the zero point is. Done once per crane, on site." },
+  ingest: { term: "Data address", plain: "The network address the sensor boards send their readings to." },
+  simulation: { term: "Practice mode", plain: "The yard is being driven by a built-in simulator that produces realistic fake sensor readings. Nothing here is connected to real equipment." },
+  twin: { term: "Digital twin", plain: "A live 3D copy of the real yard that moves when the real cranes and trucks move." },
+  slot: { term: "Slot", plain: "One storage position, written like A-05-03-2: block A, bay 5, row 3, tier (layer) 2." },
+} as const;
+
+export type GlossaryKey = keyof typeof GLOSSARY;

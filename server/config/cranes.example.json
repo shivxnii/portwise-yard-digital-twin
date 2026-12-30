@@ -1,0 +1,93 @@
+{
+  "_readme": "Rename to cranes.json to use. Counts are zero at the crane park position; mPerTick = metres per encoder tick; zeroX/zeroY = yard coordinates (m) of that zero; ropeZero = rope length (m) at zero hoist counts. Measure these on site.",
+  "RTG-A": {
+    "gantry": {
+      "mPerTick": 0.01,
+      "zeroX": 74
+    },
+    "trolley": {
+      "mPerTick": 0.005,
+      "zeroY": 29.5
+    },
+    "hoist": {
+      "mPerTick": 0.005,
+      "ropeZero": 3.5
+    },
+    "trolleyZ": 17.5
+  },
+  "RTG-B": {
+    "gantry": {
+      "mPerTick": 0.01,
+      "zeroX": 212
+    },
+    "trolley": {
+      "mPerTick": 0.005,
+      "zeroY": 29.5
+    },
+    "hoist": {
+      "mPerTick": 0.005,
+      "ropeZero": 3.5
+    },
+    "trolleyZ": 17.5
+  },
+  "RTG-C": {
+    "gantry": {
+      "mPerTick": 0.01,
+      "zeroX": 74
+    },
+    "trolley": {
+      "mPerTick": 0.005,
+      "zeroY": 73.5
+    },
+    "hoist": {
+      "mPerTick": 0.005,
+      "ropeZero": 3.5
+    },
+    "trolleyZ": 17.5
+  },
+  "RTG-D": {
+    "gantry": {
+      "mPerTick": 0.01,
+      "zeroX": 212
+    },
+    "trolley": {
+      "mPerTick": 0.005,
+      "zeroY": 73.5
+    },
+    "hoist": {
+      "mPerTick": 0.005,
+      "ropeZero": 3.5
+    },
+    "trolleyZ": 17.5
+  },
+  "RTG-E": {
+    "gantry": {
+      "mPerTick": 0.01,
+      "zeroX": 74
+    },
+    "trolley": {
+      "mPerTick": 0.005,
+      "zeroY": 117.5
+    },
+    "hoist": {
+      "mPerTick": 0.005,
+      "ropeZero": 3.5
+    },
+    "trolleyZ": 17.5
+  },
+  "RTG-F": {
+    "gantry": {
+      "mPerTick": 0.01,
+      "zeroX": 212
+    },
+    "trolley": {
+      "mPerTick": 0.005,
+      "zeroY": 117.5
+    },
+    "hoist": {
+      "mPerTick": 0.005,
+      "ropeZero": 3.5
+    },
+    "trolleyZ": 17.5
+  }
+}
