@@ -6,7 +6,7 @@ It started as the Portwise seaport 3D app. Ships, sea traffic and the logistics 
 
 **Status.** The whole workflow runs and is tested **in simulation**: the built-in "virtual hardware" produces the same raw sensor messages real ESP32 nodes would send. Nothing here has run on physical sensors yet. The ESP32 sketches in `firmware/` are reference code that has not been compiled or flashed. See [what is and isn't verified](#what-is-verified).
 
-## Run it
+## Run it 
 
 Needs Node 22+.
 
